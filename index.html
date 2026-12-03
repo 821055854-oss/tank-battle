@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>坦克大战 Tank Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrap">
+    <div id="stage">
+      <canvas id="game" width="624" height="624"></canvas>
+      <div id="overlay" class="show">
+        <h1 class="title">坦克大战</h1>
+        <p class="subtitle">TANK BATTLE</p>
+        <div class="menu">
+          <button id="btn-start">开始游戏</button>
+          <button id="btn-help">操作说明</button>
+          <button id="btn-mute">音效：开</button>
+        </div>
+        <div id="help-panel" class="hidden">
+          <p>移动：WASD 或 方向键</p>
+          <p>射击：空格 或 J</p>
+          <p>暂停：P　　静音：M</p>
+          <p>保护金色基地，消灭全部敌方坦克即可过关。</p>
+          <p>拾取闪烁道具：星星升级、坦克加命、炸弹清屏、铁锹护基地、时钟冻结敌人、护盾无敌。</p>
+        </div>
+      </div>
+    </div>
+    <div id="hud">
+      <div class="hud-block"><span class="hud-label">关卡</span><span id="hud-level">1</span></div>
+      <div class="hud-block"><span class="hud-label">得分</span><span id="hud-score">0</span></div>
+      <div class="hud-block"><span class="hud-label">生命</span><span id="hud-lives">3</span></div>
+      <div class="hud-block"><span class="hud-label">剩余敌人</span><span id="hud-enemies">20</span></div>
+      <div class="hud-block"><span class="hud-label">玩家等级</span><span id="hud-tier">1</span></div>
+      <div class="hud-tip">WASD/方向键移动 · 空格射击 · P暂停 · M静音</div>
+    </div>
+  </div>
+  <script src="js/audio.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
